@@ -18,7 +18,8 @@ fun mapper(str: String): Int {
     return str.length
 }
 
-fun stringMapper(str: String, mapper: (String) -> Int): Int {
+fun stringMapper(str: String, mapper: (String) -> Int)
+: Int {
     return mapper(str)
 }
 
