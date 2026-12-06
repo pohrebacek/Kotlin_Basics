@@ -30,4 +30,21 @@ fun main() {
     val l4 = b!!.length //NPE
 
     //nullable receiver
+
+    //let function
+    b?.let {println("ej")} //spustí blok kodu pokud je kontrolovaná hodnota not null
+
+    //SAFE CASTS - pokud se nepovede převést hodnotu na danej datovej typ tak to vrátí null
+    // Declares a variable of type Any, which can hold any type of value
+    val c: Any = "Hello, Kotlin!"
+
+    // Safe casts to Int using the 'as?' operator
+        val cInt: Int? = c as? Int
+    // Safe casts to String using the 'as?' operator
+        val cString: String? = c as? String
+
+        println(cInt)
+    // null
+        println(cString)
+    // "Hello, Kotlin!"
 }
