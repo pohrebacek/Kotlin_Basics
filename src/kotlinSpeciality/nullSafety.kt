@@ -47,4 +47,10 @@ fun main() {
     // null
         println(cString)
     // "Hello, Kotlin!"
+
+
+    //COLLECTIONS OF A NULLABLE TYPE
+    val nullableList: List<Int?> = listOf(1, 2, null, 4)
+    val intList: List<Int> = nullableList.filterNotNull()
+    println(intList) // [1, 2, 4]
 }
