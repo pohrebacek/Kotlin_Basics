@@ -25,4 +25,7 @@ fun main() {
         val mul = a * b
         return mul
     }
+
+    //return v lambdě nás vyhodí z main fce
+    //return z anonymní fce fachá normálně
 }
